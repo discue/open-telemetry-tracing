@@ -8,4 +8,24 @@ on:
   pull_request:
     branches:
       - main
+jobs:
+  build:
+    timeout-minutes: 15
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [lts/*]
+
+    steps:
+    - name: Git checkout
+      uses: actions/checkout@v7.0.1
+
+    - name: Use Node.js ${{ matrix.node-version }}
+      uses: actions/setup-node@v7
+      with:
+        node-version: ${{ matrix.node-version }}
+
+    - run: npm ci
+
+    - name: Test 
       run: ./test.sh
