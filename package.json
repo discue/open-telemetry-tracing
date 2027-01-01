@@ -44,30 +44,30 @@
   "dependencies": {
     "@google-cloud/opentelemetry-cloud-trace-exporter": "^3.1.0",
     "@opentelemetry/exporter-jaeger": "^2.12.0",
-    "@opentelemetry/exporter-trace-otlp-http": "^0.223.0",
-    "@opentelemetry/instrumentation": "^0.223.0",
-    "@opentelemetry/instrumentation-aws-lambda": "^0.75.0",
-    "@opentelemetry/instrumentation-dns": "^0.66.0",
-    "@opentelemetry/instrumentation-express": "^0.71.1",
-    "@opentelemetry/instrumentation-fs": "^0.42.0",
-    "@opentelemetry/instrumentation-grpc": "^0.223.0",
-    "@opentelemetry/instrumentation-http": "^0.223.0",
-    "@opentelemetry/instrumentation-mongodb": "^0.76.0",
-    "@opentelemetry/instrumentation-net": "^0.67.0",
-    "@opentelemetry/instrumentation-pino": "^0.69.0",
-    "@opentelemetry/sdk-node": "^0.223.0"
+    "@opentelemetry/exporter-trace-otlp-http": "^0.303.0",
+    "@opentelemetry/instrumentation": "^0.303.0",
+    "@opentelemetry/instrumentation-aws-lambda": "^0.79.0",
+    "@opentelemetry/instrumentation-dns": "^0.70.0",
+    "@opentelemetry/instrumentation-express": "^0.75.0",
+    "@opentelemetry/instrumentation-fs": "^0.46.0",
+    "@opentelemetry/instrumentation-grpc": "^0.303.0",
+    "@opentelemetry/instrumentation-http": "^0.303.0",
+    "@opentelemetry/instrumentation-mongodb": "^0.80.0",
+    "@opentelemetry/instrumentation-net": "^0.71.0",
+    "@opentelemetry/instrumentation-pino": "^0.73.0",
+    "@opentelemetry/sdk-node": "^0.303.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^6.1.0",
+    "@stylistic/eslint-plugin": "^6.1.2",
     "chai": "^4.3.10",
-    "eslint": "^10.16.0",
-    "eslint-plugin-jsdoc": "^65.10.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-jsdoc": "^65.10.4",
     "express": "^5.3.0",
     "globals": "^17.15.1",
     "mocha": "^12.0.3",
     "nyc": "^18.0.0",
     "standard-version": "^9.5.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
